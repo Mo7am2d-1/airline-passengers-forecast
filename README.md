@@ -1,7 +1,6 @@
 # Airline Passengers Forecast
 
-A practice project from my machine learning course - a first small time
-series project. It forecasts monthly airline passengers using regression
+Practice project built with AI assistance on a public dataset. It forecasts monthly airline passengers using regression
 on time-based features (trend, month of year, lagged values), and
 includes a Streamlit app that forecasts future months.
 
